@@ -3616,6 +3616,12 @@ namespace thermal {
 		{469, sensor_cfg_bengal},
 		{470, sensor_cfg_bengal},
 		{518, sensor_cfg_khaje},  //khaje
+		{561, sensor_cfg_khaje},  //khajeP
+		{562, sensor_cfg_khaje},  //khajeQ
+		{584, sensor_cfg_khaje},  //khajeXR
+		{585, sensor_cfg_khaje},  //khajeG
+		{586, sensor_cfg_khaje},  //khajeIOT
+		{762, sensor_cfg_khaje},  //KhajeSMP
 		{473, sensor_cfg_scuba},
 		{474, sensor_cfg_scuba},
 		{394, sensor_cfg_trinket},
