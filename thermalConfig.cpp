@@ -1195,11 +1195,11 @@ namespace thermal {
 	std::vector<struct target_therm_cfg>  diwali_specific = {
 		{
 			TemperatureType::BCL_CURRENT,
-			{ "pm8350b-ibat-lvl0" },
+			{ "pm7250b-ibat-lvl0" },
 			"ibat",
 			{
-			[SEVERE] = 6000,
-			[SHUTDOWN] = 7500,
+			[SEVERE] = 9000,
+			[SHUTDOWN] = 9500,
 			},
 			true,
 		},
@@ -3658,6 +3658,8 @@ namespace thermal {
 		{482, waipio_common}, //Waipio
 		{552, waipio_common}, //Waipio-LTE
 		{506, waipio_common}, //diwali
+		{547, waipio_common}, //diwali
+		{564, waipio_common}, //diwali-LTE
 		{530, waipio_common}, // cape
 		{531, waipio_common}, // cape
 		{540, waipio_common}, // cape
@@ -3726,6 +3728,8 @@ namespace thermal {
 		{482, waipio_specific}, //Waipio
 		{552, waipio_specific}, //Waipio-LTE
 		{506, diwali_specific}, //diwali
+		{547, diwali_specific}, //diwali
+		{564, diwali_specific}, //diwali-LTE
 		{530, waipio_specific}, // cape
 		{531, waipio_specific}, // cape
 		{540, waipio_specific}, // cape
